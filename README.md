@@ -20,5 +20,5 @@ Soy estudiante de **Desarrollo de Software Multiplataforma** en la Universidad T
 = DiffEq Calculator: Herramienta en Python para resolver ecuaciones diferenciales de forma automatizada.
 ---
 📫 **¿Cómo contactarme?**
-- [LinkedIn](www.linkedin.com/in/jeremy-ramirez-escobar)
+- [LinkedIn](https://www.linkedin.com/in/jeremy-ramirez-escobar)
 - Correo: jeremyramirez206@gmail.com
