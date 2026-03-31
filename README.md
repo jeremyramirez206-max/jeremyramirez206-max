@@ -1,10 +1,10 @@
 # ¡Hola! Soy Jeremy Ramirez Escobar 👋
 
-Soy estudiante de **Desarrollo de Software Multiplataforma** en la Universidad Tecnológica del Norte de Aguascalientes (UTNA). Actualmente me encuentro en el 5to cuatrimestre, preparándome para mis estadías profesionales.
+Soy estudiante de **Desarrollo de Software Multiplataforma** en la Universidad Tecnológica del Norte de Aguascalientes (UTNA). Actualmente me encuentro en el 4to cuatrimestre, preparándome para mis estadías profesionales.
 
 ### 🚀 Sobre mí:
 - 📱 Me enfoco en el desarrollo de aplicaciones móviles multiplataforma con **React Native** y **Expo**.
-- 🌐 Tengo experiencia desarrollando soluciones web y backend con **PHP**, **JavaScript** y **TypeScript**.
+- 🌐 Desarrollo de aplicaciones web con **JavaScript**, **React (JSX)** y backend con **PHP** y **TypeScript**.
 - 🗄️ Manejo de bases de datos relacionales con **SQL Server** (Consultas avanzadas y diseño).
 - 🧪 Conocimientos en automatización de pruebas con **Selenium** y metodologías ágiles (**SCRUM**).
 
@@ -14,11 +14,12 @@ Soy estudiante de **Desarrollo de Software Multiplataforma** en la Universidad T
 - **Herramientas:** Git, GitHub, Postman, SQL Server.
 
 ### 📈 Proyectos Destacados:
-- **Crepería App:** Gestión de pedidos y ventas (Full-stack).
-- **Masa-Resorte:** Modelado matemático y resolución de sistemas físicos.
-- Snake Game: Juego clásico desarrollado con React (JSX) enfocado en el manejo de estados.
-= DiffEq Calculator: Herramienta en Python para resolver ecuaciones diferenciales de forma automatizada.
+- **Snake Game:** Un reto de lógica desarrollado con **React (JSX)** enfocado en el manejo de estados dinámicos.
+- **DiffEq Calculator:** Script en **Python** diseñado para la resolución automatizada de ecuaciones diferenciales de segundo orden.
+- **Crepería Web App:** Sistema integral de gestión de pedidos desarrollado con **JavaScript** y consumo de Web Services.
+- **Análisis Northwind:** Implementación de consultas complejas y optimización de bases de datos en **SQL Server**.
+
 ---
-📫 **¿Cómo contactarme?**
+### 📫 ¿Cómo contactarme?
 - [LinkedIn](https://www.linkedin.com/in/jeremy-ramirez-escobar)
-- Correo: jeremyramirez206@gmail.com
+- **Correo:** jeremyramirez206@gmail.com
