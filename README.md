@@ -1,6 +1,6 @@
 # ¡Hola! Soy Jeremy Ramirez Escobar 👋
 
-Soy estudiante de **Desarrollo de Software Multiplataforma** en la Universidad Tecnológica del Norte de Aguascalientes (UTNA). Actualmente me encuentro en el 4to cuatrimestre, preparándome para mis estadías profesionales.
+Soy estudiante de **Desarrollo de Software Multiplataforma** en la Universidad Tecnológica del Norte de Aguascalientes (UTNA). Actualmente me encuentro en el 5to cuatrimestre, preparándome para mis estadías profesionales.
 
 ### 🚀 Sobre mí:
 - 📱 Me enfoco en el desarrollo de aplicaciones móviles multiplataforma con **React Native** y **Expo**.
